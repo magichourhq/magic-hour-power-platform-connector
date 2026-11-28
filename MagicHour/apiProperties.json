@@ -23,6 +23,16 @@
           "x-ms-apimTemplateParameter.existsAction": "override",
           "x-ms-apimTemplate-policySection": "Request"
         }
+      },
+      {
+        "templateId": "setheader",
+        "title": "Identify the Power Platform connector",
+        "parameters": {
+          "x-ms-apimTemplateParameter.name": "X-MagicHour-Source",
+          "x-ms-apimTemplateParameter.value": "power-platform",
+          "x-ms-apimTemplateParameter.existsAction": "override",
+          "x-ms-apimTemplate-policySection": "Request"
+        }
       }
     ],
     "publisher": "Magic Hour",
